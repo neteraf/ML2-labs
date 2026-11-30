@@ -1,0 +1,6 @@
+data
+.venv
+.ipynb_checkpoints
+uv.lock
+runs
+.DS_store
